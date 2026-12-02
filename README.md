@@ -5919,3 +5919,23 @@
 <li class='mb-2'><a href='https://github.com/XiaoYouChR/Ghost-Downloader-3' class='text-blue-600 hover:underline'>XiaoYouChR/Ghost-Downloader-3</a> ⭐ 22495</li>
 <li class='mb-2'><a href='https://github.com/zhouxiaoka/autoclip' class='text-blue-600 hover:underline'>zhouxiaoka/autoclip</a> ⭐ 20001</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-02
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/elementalsouls/Claude-BugHunter' class='text-blue-600 hover:underline'>elementalsouls/Claude-BugHunter</a> ⭐ 32975</li>
+<li class='mb-2'><a href='https://github.com/obra/superpowers' class='text-blue-600 hover:underline'>obra/superpowers</a> ⭐ 331326</li>
+<li class='mb-2'><a href='https://github.com/HKUDS/CLI-Anything' class='text-blue-600 hover:underline'>HKUDS/CLI-Anything</a> ⭐ 69888</li>
+<li class='mb-2'><a href='https://github.com/jingyaogong/minimind' class='text-blue-600 hover:underline'>jingyaogong/minimind</a> ⭐ 74756</li>
+<li class='mb-2'><a href='https://github.com/cursor/plugins' class='text-blue-600 hover:underline'>cursor/plugins</a> ⭐ 21044</li>
+<li class='mb-2'><a href='https://github.com/firecrawl/firecrawl' class='text-blue-600 hover:underline'>firecrawl/firecrawl</a> ⭐ 215264</li>
+<li class='mb-2'><a href='https://github.com/nginx/nginx' class='text-blue-600 hover:underline'>nginx/nginx</a> ⭐ 34250</li>
+<li class='mb-2'><a href='https://github.com/openvinotoolkit/openvino' class='text-blue-600 hover:underline'>openvinotoolkit/openvino</a> ⭐ 13592</li>
+<li class='mb-2'><a href='https://github.com/cathrynlavery/diagram-design' class='text-blue-600 hover:underline'>cathrynlavery/diagram-design</a> ⭐ 77801</li>
+<li class='mb-2'><a href='https://github.com/mvanhorn/last30days-skill' class='text-blue-600 hover:underline'>mvanhorn/last30days-skill</a> ⭐ 79488</li>
+<li class='mb-2'><a href='https://github.com/google-labs-code/stitch-skills' class='text-blue-600 hover:underline'>google-labs-code/stitch-skills</a> ⭐ 15648</li>
+<li class='mb-2'><a href='https://github.com/mjmirza/app-store-compliance' class='text-blue-600 hover:underline'>mjmirza/app-store-compliance</a> ⭐ 10543</li>
+<li class='mb-2'><a href='https://github.com/Tracer-Cloud/opensre' class='text-blue-600 hover:underline'>Tracer-Cloud/opensre</a> ⭐ 17555</li>
+<li class='mb-2'><a href='https://github.com/toeverything/AFFiNE' class='text-blue-600 hover:underline'>toeverything/AFFiNE</a> ⭐ 81685</li>
+<li class='mb-2'><a href='https://github.com/XiaoYouChR/Ghost-Downloader-3' class='text-blue-600 hover:underline'>XiaoYouChR/Ghost-Downloader-3</a> ⭐ 23443</li>
+<li class='mb-2'><a href='https://github.com/zhouxiaoka/autoclip' class='text-blue-600 hover:underline'>zhouxiaoka/autoclip</a> ⭐ 20912</li>
+
