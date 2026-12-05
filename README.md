@@ -5959,3 +5959,18 @@
 <li class='mb-2'><a href='https://github.com/XiaoYouChR/Ghost-Downloader-3' class='text-blue-600 hover:underline'>XiaoYouChR/Ghost-Downloader-3</a> ⭐ 24252</li>
 <li class='mb-2'><a href='https://github.com/zhouxiaoka/autoclip' class='text-blue-600 hover:underline'>zhouxiaoka/autoclip</a> ⭐ 21560</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-05
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/mattpocock/skills' class='text-blue-600 hover:underline'>mattpocock/skills</a> ⭐ 339769</li>
+<li class='mb-2'><a href='https://github.com/bitcoin/bitcoin' class='text-blue-600 hover:underline'>bitcoin/bitcoin</a> ⭐ 91111</li>
+<li class='mb-2'><a href='https://github.com/thesysdev/openui' class='text-blue-600 hover:underline'>thesysdev/openui</a> ⭐ 17426</li>
+<li class='mb-2'><a href='https://github.com/andrewyng/openworker' class='text-blue-600 hover:underline'>andrewyng/openworker</a> ⭐ 20523</li>
+<li class='mb-2'><a href='https://github.com/Universidade-Livre/ciencia-da-computacao' class='text-blue-600 hover:underline'>Universidade-Livre/ciencia-da-computacao</a> ⭐ 21355</li>
+<li class='mb-2'><a href='https://github.com/ravindu644/Droidspaces-OSS' class='text-blue-600 hover:underline'>ravindu644/Droidspaces-OSS</a> ⭐ 3178</li>
+<li class='mb-2'><a href='https://github.com/BitterSecurity/Decepticon' class='text-blue-600 hover:underline'>BitterSecurity/Decepticon</a> ⭐ 7307</li>
+<li class='mb-2'><a href='https://github.com/Infisical/infisical' class='text-blue-600 hover:underline'>Infisical/infisical</a> ⭐ 31477</li>
+<li class='mb-2'><a href='https://github.com/cursor/plugins' class='text-blue-600 hover:underline'>cursor/plugins</a> ⭐ 21718</li>
+<li class='mb-2'><a href='https://github.com/ChromeDevTools/chrome-devtools-mcp' class='text-blue-600 hover:underline'>ChromeDevTools/chrome-devtools-mcp</a> ⭐ 60696</li>
+<li class='mb-2'><a href='https://github.com/TauricResearch/TradingAgents' class='text-blue-600 hover:underline'>TauricResearch/TradingAgents</a> ⭐ 125285</li>
+
