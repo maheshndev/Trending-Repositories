@@ -5974,3 +5974,21 @@
 <li class='mb-2'><a href='https://github.com/ChromeDevTools/chrome-devtools-mcp' class='text-blue-600 hover:underline'>ChromeDevTools/chrome-devtools-mcp</a> ⭐ 60696</li>
 <li class='mb-2'><a href='https://github.com/TauricResearch/TradingAgents' class='text-blue-600 hover:underline'>TauricResearch/TradingAgents</a> ⭐ 125285</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-06
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/Infisical/infisical' class='text-blue-600 hover:underline'>Infisical/infisical</a> ⭐ 32116</li>
+<li class='mb-2'><a href='https://github.com/jundot/omlx' class='text-blue-600 hover:underline'>jundot/omlx</a> ⭐ 24540</li>
+<li class='mb-2'><a href='https://github.com/unslothai/unsloth' class='text-blue-600 hover:underline'>unslothai/unsloth</a> ⭐ 81314</li>
+<li class='mb-2'><a href='https://github.com/mattpocock/skills' class='text-blue-600 hover:underline'>mattpocock/skills</a> ⭐ 340669</li>
+<li class='mb-2'><a href='https://github.com/bitcoin/bitcoin' class='text-blue-600 hover:underline'>bitcoin/bitcoin</a> ⭐ 91363</li>
+<li class='mb-2'><a href='https://github.com/Niko1221/Strata' class='text-blue-600 hover:underline'>Niko1221/Strata</a> ⭐ 52276</li>
+<li class='mb-2'><a href='https://github.com/ggml-org/llama.cpp' class='text-blue-600 hover:underline'>ggml-org/llama.cpp</a> ⭐ 137726</li>
+<li class='mb-2'><a href='https://github.com/cursor/plugins' class='text-blue-600 hover:underline'>cursor/plugins</a> ⭐ 21961</li>
+<li class='mb-2'><a href='https://github.com/thesysdev/openui' class='text-blue-600 hover:underline'>thesysdev/openui</a> ⭐ 18454</li>
+<li class='mb-2'><a href='https://github.com/Alishahryar1/free-claude-code' class='text-blue-600 hover:underline'>Alishahryar1/free-claude-code</a> ⭐ 77478</li>
+<li class='mb-2'><a href='https://github.com/figma/mcp-server-guide' class='text-blue-600 hover:underline'>figma/mcp-server-guide</a> ⭐ 2437</li>
+<li class='mb-2'><a href='https://github.com/ChromeDevTools/chrome-devtools-mcp' class='text-blue-600 hover:underline'>ChromeDevTools/chrome-devtools-mcp</a> ⭐ 61073</li>
+<li class='mb-2'><a href='https://github.com/VoltAgent/awesome-design-md' class='text-blue-600 hover:underline'>VoltAgent/awesome-design-md</a> ⭐ 135089</li>
+<li class='mb-2'><a href='https://github.com/ArnasDon/wacrm' class='text-blue-600 hover:underline'>ArnasDon/wacrm</a> ⭐ 3329</li>
+
