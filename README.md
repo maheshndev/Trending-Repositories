@@ -5992,3 +5992,19 @@
 <li class='mb-2'><a href='https://github.com/VoltAgent/awesome-design-md' class='text-blue-600 hover:underline'>VoltAgent/awesome-design-md</a> ⭐ 135089</li>
 <li class='mb-2'><a href='https://github.com/ArnasDon/wacrm' class='text-blue-600 hover:underline'>ArnasDon/wacrm</a> ⭐ 3329</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-07
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/Niko1221/Strata' class='text-blue-600 hover:underline'>Niko1221/Strata</a> ⭐ 54748</li>
+<li class='mb-2'><a href='https://github.com/bitcoin/bitcoin' class='text-blue-600 hover:underline'>bitcoin/bitcoin</a> ⭐ 91851</li>
+<li class='mb-2'><a href='https://github.com/andrewyng/openworker' class='text-blue-600 hover:underline'>andrewyng/openworker</a> ⭐ 21584</li>
+<li class='mb-2'><a href='https://github.com/jundot/omlx' class='text-blue-600 hover:underline'>jundot/omlx</a> ⭐ 24840</li>
+<li class='mb-2'><a href='https://github.com/jesdga95/basalt' class='text-blue-600 hover:underline'>jesdga95/basalt</a> ⭐ 3597</li>
+<li class='mb-2'><a href='https://github.com/Infisical/infisical' class='text-blue-600 hover:underline'>Infisical/infisical</a> ⭐ 32726</li>
+<li class='mb-2'><a href='https://github.com/ChromeDevTools/chrome-devtools-mcp' class='text-blue-600 hover:underline'>ChromeDevTools/chrome-devtools-mcp</a> ⭐ 61465</li>
+<li class='mb-2'><a href='https://github.com/RinDig/icm-architect' class='text-blue-600 hover:underline'>RinDig/icm-architect</a> ⭐ 7630</li>
+<li class='mb-2'><a href='https://github.com/unslothai/unsloth' class='text-blue-600 hover:underline'>unslothai/unsloth</a> ⭐ 81791</li>
+<li class='mb-2'><a href='https://github.com/thesysdev/openui' class='text-blue-600 hover:underline'>thesysdev/openui</a> ⭐ 19662</li>
+<li class='mb-2'><a href='https://github.com/ArnasDon/wacrm' class='text-blue-600 hover:underline'>ArnasDon/wacrm</a> ⭐ 3694</li>
+<li class='mb-2'><a href='https://github.com/BitterSecurity/Decepticon' class='text-blue-600 hover:underline'>BitterSecurity/Decepticon</a> ⭐ 8010</li>
+
