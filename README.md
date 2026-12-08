@@ -6008,3 +6008,23 @@
 <li class='mb-2'><a href='https://github.com/ArnasDon/wacrm' class='text-blue-600 hover:underline'>ArnasDon/wacrm</a> ⭐ 3694</li>
 <li class='mb-2'><a href='https://github.com/BitterSecurity/Decepticon' class='text-blue-600 hover:underline'>BitterSecurity/Decepticon</a> ⭐ 8010</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-08
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/RinDig/icm-architect' class='text-blue-600 hover:underline'>RinDig/icm-architect</a> ⭐ 9492</li>
+<li class='mb-2'><a href='https://github.com/Niko1221/Strata' class='text-blue-600 hover:underline'>Niko1221/Strata</a> ⭐ 57093</li>
+<li class='mb-2'><a href='https://github.com/bitcoin/bitcoin' class='text-blue-600 hover:underline'>bitcoin/bitcoin</a> ⭐ 92174</li>
+<li class='mb-2'><a href='https://github.com/thesysdev/openui' class='text-blue-600 hover:underline'>thesysdev/openui</a> ⭐ 21102</li>
+<li class='mb-2'><a href='https://github.com/Infisical/infisical' class='text-blue-600 hover:underline'>Infisical/infisical</a> ⭐ 33266</li>
+<li class='mb-2'><a href='https://github.com/jesdga95/basalt' class='text-blue-600 hover:underline'>jesdga95/basalt</a> ⭐ 4315</li>
+<li class='mb-2'><a href='https://github.com/magnitudedev/magnitude' class='text-blue-600 hover:underline'>magnitudedev/magnitude</a> ⭐ 12299</li>
+<li class='mb-2'><a href='https://github.com/unslothai/unsloth' class='text-blue-600 hover:underline'>unslothai/unsloth</a> ⭐ 82324</li>
+<li class='mb-2'><a href='https://github.com/jundot/omlx' class='text-blue-600 hover:underline'>jundot/omlx</a> ⭐ 25095</li>
+<li class='mb-2'><a href='https://github.com/lukasz-madon/awesome-remote-job' class='text-blue-600 hover:underline'>lukasz-madon/awesome-remote-job</a> ⭐ 54893</li>
+<li class='mb-2'><a href='https://github.com/flectar/mail' class='text-blue-600 hover:underline'>flectar/mail</a> ⭐ 3398</li>
+<li class='mb-2'><a href='https://github.com/jackwener/OpenCLI' class='text-blue-600 hover:underline'>jackwener/OpenCLI</a> ⭐ 32498</li>
+<li class='mb-2'><a href='https://github.com/ChromeDevTools/chrome-devtools-mcp' class='text-blue-600 hover:underline'>ChromeDevTools/chrome-devtools-mcp</a> ⭐ 61951</li>
+<li class='mb-2'><a href='https://github.com/avelino/awesome-go' class='text-blue-600 hover:underline'>avelino/awesome-go</a> ⭐ 198372</li>
+<li class='mb-2'><a href='https://github.com/tt-a1i/archify' class='text-blue-600 hover:underline'>tt-a1i/archify</a> ⭐ 106037</li>
+<li class='mb-2'><a href='https://github.com/BitterSecurity/Decepticon' class='text-blue-600 hover:underline'>BitterSecurity/Decepticon</a> ⭐ 8844</li>
+
