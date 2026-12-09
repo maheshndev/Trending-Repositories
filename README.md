@@ -6028,3 +6028,28 @@
 <li class='mb-2'><a href='https://github.com/tt-a1i/archify' class='text-blue-600 hover:underline'>tt-a1i/archify</a> ⭐ 106037</li>
 <li class='mb-2'><a href='https://github.com/BitterSecurity/Decepticon' class='text-blue-600 hover:underline'>BitterSecurity/Decepticon</a> ⭐ 8844</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-09
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/ChromeDevTools/chrome-devtools-mcp' class='text-blue-600 hover:underline'>ChromeDevTools/chrome-devtools-mcp</a> ⭐ 62510</li>
+<li class='mb-2'><a href='https://github.com/helm/helm' class='text-blue-600 hover:underline'>helm/helm</a> ⭐ 30815</li>
+<li class='mb-2'><a href='https://github.com/RinDig/icm-architect' class='text-blue-600 hover:underline'>RinDig/icm-architect</a> ⭐ 10343</li>
+<li class='mb-2'><a href='https://github.com/ruvnet/ruflo' class='text-blue-600 hover:underline'>ruvnet/ruflo</a> ⭐ 83602</li>
+<li class='mb-2'><a href='https://github.com/prettier/prettier' class='text-blue-600 hover:underline'>prettier/prettier</a> ⭐ 52801</li>
+<li class='mb-2'><a href='https://github.com/fluxcd/flux2' class='text-blue-600 hover:underline'>fluxcd/flux2</a> ⭐ 8782</li>
+<li class='mb-2'><a href='https://github.com/rohitg00/ai-engineering-from-scratch' class='text-blue-600 hover:underline'>rohitg00/ai-engineering-from-scratch</a> ⭐ 82715</li>
+<li class='mb-2'><a href='https://github.com/thesysdev/openui' class='text-blue-600 hover:underline'>thesysdev/openui</a> ⭐ 21862</li>
+<li class='mb-2'><a href='https://github.com/elastic/elasticsearch' class='text-blue-600 hover:underline'>elastic/elasticsearch</a> ⭐ 79183</li>
+<li class='mb-2'><a href='https://github.com/nodejs/node' class='text-blue-600 hover:underline'>nodejs/node</a> ⭐ 123795</li>
+<li class='mb-2'><a href='https://github.com/magnitudedev/magnitude' class='text-blue-600 hover:underline'>magnitudedev/magnitude</a> ⭐ 13863</li>
+<li class='mb-2'><a href='https://github.com/BitterSecurity/Decepticon' class='text-blue-600 hover:underline'>BitterSecurity/Decepticon</a> ⭐ 9442</li>
+<li class='mb-2'><a href='https://github.com/unslothai/unsloth' class='text-blue-600 hover:underline'>unslothai/unsloth</a> ⭐ 82657</li>
+<li class='mb-2'><a href='https://github.com/rancher/rancher' class='text-blue-600 hover:underline'>rancher/rancher</a> ⭐ 26288</li>
+<li class='mb-2'><a href='https://github.com/goharbor/harbor' class='text-blue-600 hover:underline'>goharbor/harbor</a> ⭐ 30141</li>
+<li class='mb-2'><a href='https://github.com/zeux/meshoptimizer' class='text-blue-600 hover:underline'>zeux/meshoptimizer</a> ⭐ 9392</li>
+<li class='mb-2'><a href='https://github.com/jesdga95/basalt' class='text-blue-600 hover:underline'>jesdga95/basalt</a> ⭐ 4833</li>
+<li class='mb-2'><a href='https://github.com/prometheus/prometheus' class='text-blue-600 hover:underline'>prometheus/prometheus</a> ⭐ 68489</li>
+<li class='mb-2'><a href='https://github.com/grafana/loki' class='text-blue-600 hover:underline'>grafana/loki</a> ⭐ 29611</li>
+<li class='mb-2'><a href='https://github.com/jackwener/OpenCLI' class='text-blue-600 hover:underline'>jackwener/OpenCLI</a> ⭐ 32969</li>
+<li class='mb-2'><a href='https://github.com/andrewyng/openworker' class='text-blue-600 hover:underline'>andrewyng/openworker</a> ⭐ 22372</li>
+
