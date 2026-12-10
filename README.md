@@ -6053,3 +6053,19 @@
 <li class='mb-2'><a href='https://github.com/jackwener/OpenCLI' class='text-blue-600 hover:underline'>jackwener/OpenCLI</a> ⭐ 32969</li>
 <li class='mb-2'><a href='https://github.com/andrewyng/openworker' class='text-blue-600 hover:underline'>andrewyng/openworker</a> ⭐ 22372</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-10
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/langbot-app/LangBot' class='text-blue-600 hover:underline'>langbot-app/LangBot</a> ⭐ 21218</li>
+<li class='mb-2'><a href='https://github.com/magnitudedev/magnitude' class='text-blue-600 hover:underline'>magnitudedev/magnitude</a> ⭐ 15808</li>
+<li class='mb-2'><a href='https://github.com/mksglu/context-mode' class='text-blue-600 hover:underline'>mksglu/context-mode</a> ⭐ 35682</li>
+<li class='mb-2'><a href='https://github.com/forcedotcom/sf-skills' class='text-blue-600 hover:underline'>forcedotcom/sf-skills</a> ⭐ 1250</li>
+<li class='mb-2'><a href='https://github.com/NousResearch/hermes-agent' class='text-blue-600 hover:underline'>NousResearch/hermes-agent</a> ⭐ 269919</li>
+<li class='mb-2'><a href='https://github.com/hindsightai/hindsight' class='text-blue-600 hover:underline'>hindsightai/hindsight</a> ⭐ 69142</li>
+<li class='mb-2'><a href='https://github.com/XiaomingX/ai-money-maker-handbook' class='text-blue-600 hover:underline'>XiaomingX/ai-money-maker-handbook</a> ⭐ 10572</li>
+<li class='mb-2'><a href='https://github.com/zed-industries/gpui' class='text-blue-600 hover:underline'>zed-industries/gpui</a> ⭐ 4093</li>
+<li class='mb-2'><a href='https://github.com/koala73/worldmonitor' class='text-blue-600 hover:underline'>koala73/worldmonitor</a> ⭐ 92028</li>
+<li class='mb-2'><a href='https://github.com/MiniMax-AI/minimax-code' class='text-blue-600 hover:underline'>MiniMax-AI/minimax-code</a> ⭐ 2816</li>
+<li class='mb-2'><a href='https://github.com/elastic/elasticsearch' class='text-blue-600 hover:underline'>elastic/elasticsearch</a> ⭐ 79346</li>
+<li class='mb-2'><a href='https://github.com/PurpleDoubleD/locally-uncensored' class='text-blue-600 hover:underline'>PurpleDoubleD/locally-uncensored</a> ⭐ 6895</li>
+
