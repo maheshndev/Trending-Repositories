@@ -6069,3 +6069,22 @@
 <li class='mb-2'><a href='https://github.com/elastic/elasticsearch' class='text-blue-600 hover:underline'>elastic/elasticsearch</a> ⭐ 79346</li>
 <li class='mb-2'><a href='https://github.com/PurpleDoubleD/locally-uncensored' class='text-blue-600 hover:underline'>PurpleDoubleD/locally-uncensored</a> ⭐ 6895</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-11
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/mksglu/context-mode' class='text-blue-600 hover:underline'>mksglu/context-mode</a> ⭐ 36235</li>
+<li class='mb-2'><a href='https://github.com/cloudflare/security-audit-skill' class='text-blue-600 hover:underline'>cloudflare/security-audit-skill</a> ⭐ 84568</li>
+<li class='mb-2'><a href='https://github.com/langbot-app/LangBot' class='text-blue-600 hover:underline'>langbot-app/LangBot</a> ⭐ 22658</li>
+<li class='mb-2'><a href='https://github.com/koala73/worldmonitor' class='text-blue-600 hover:underline'>koala73/worldmonitor</a> ⭐ 92694</li>
+<li class='mb-2'><a href='https://github.com/KKKKhazix/khazix-skills' class='text-blue-600 hover:underline'>KKKKhazix/khazix-skills</a> ⭐ 23354</li>
+<li class='mb-2'><a href='https://github.com/hindsightai/hindsight' class='text-blue-600 hover:underline'>hindsightai/hindsight</a> ⭐ 70370</li>
+<li class='mb-2'><a href='https://github.com/forcedotcom/sf-skills' class='text-blue-600 hover:underline'>forcedotcom/sf-skills</a> ⭐ 1446</li>
+<li class='mb-2'><a href='https://github.com/MiniMax-AI/minimax-code' class='text-blue-600 hover:underline'>MiniMax-AI/minimax-code</a> ⭐ 3224</li>
+<li class='mb-2'><a href='https://github.com/MervinPraison/PraisonAI' class='text-blue-600 hover:underline'>MervinPraison/PraisonAI</a> ⭐ 9952</li>
+<li class='mb-2'><a href='https://github.com/DietrichGebert/ponytail' class='text-blue-600 hover:underline'>DietrichGebert/ponytail</a> ⭐ 208946</li>
+<li class='mb-2'><a href='https://github.com/weave-os/router' class='text-blue-600 hover:underline'>weave-os/router</a> ⭐ 5882</li>
+<li class='mb-2'><a href='https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2' class='text-blue-600 hover:underline'>PathOfBuildingCommunity/PathOfBuilding-PoE2</a> ⭐ 2045</li>
+<li class='mb-2'><a href='https://github.com/XiaomingX/ai-money-maker-handbook' class='text-blue-600 hover:underline'>XiaomingX/ai-money-maker-handbook</a> ⭐ 11868</li>
+<li class='mb-2'><a href='https://github.com/zed-industries/gpui' class='text-blue-600 hover:underline'>zed-industries/gpui</a> ⭐ 5120</li>
+<li class='mb-2'><a href='https://github.com/xtool-org/xtool' class='text-blue-600 hover:underline'>xtool-org/xtool</a> ⭐ 17230</li>
+
