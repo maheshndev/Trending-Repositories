@@ -6088,3 +6088,19 @@
 <li class='mb-2'><a href='https://github.com/zed-industries/gpui' class='text-blue-600 hover:underline'>zed-industries/gpui</a> ⭐ 5120</li>
 <li class='mb-2'><a href='https://github.com/xtool-org/xtool' class='text-blue-600 hover:underline'>xtool-org/xtool</a> ⭐ 17230</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-12
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/mksglu/context-mode' class='text-blue-600 hover:underline'>mksglu/context-mode</a> ⭐ 37462</li>
+<li class='mb-2'><a href='https://github.com/zed-industries/gpui' class='text-blue-600 hover:underline'>zed-industries/gpui</a> ⭐ 5736</li>
+<li class='mb-2'><a href='https://github.com/langbot-app/LangBot' class='text-blue-600 hover:underline'>langbot-app/LangBot</a> ⭐ 23586</li>
+<li class='mb-2'><a href='https://github.com/BaaRai/ARTEX' class='text-blue-600 hover:underline'>BaaRai/ARTEX</a> ⭐ 38629</li>
+<li class='mb-2'><a href='https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2' class='text-blue-600 hover:underline'>PathOfBuildingCommunity/PathOfBuilding-PoE2</a> ⭐ 2147</li>
+<li class='mb-2'><a href='https://github.com/cloudflare/security-audit-skill' class='text-blue-600 hover:underline'>cloudflare/security-audit-skill</a> ⭐ 85888</li>
+<li class='mb-2'><a href='https://github.com/koala73/worldmonitor' class='text-blue-600 hover:underline'>koala73/worldmonitor</a> ⭐ 93253</li>
+<li class='mb-2'><a href='https://github.com/CopilotKit/OpenBot' class='text-blue-600 hover:underline'>CopilotKit/OpenBot</a> ⭐ 15348</li>
+<li class='mb-2'><a href='https://github.com/NousResearch/hermes-agent' class='text-blue-600 hover:underline'>NousResearch/hermes-agent</a> ⭐ 270881</li>
+<li class='mb-2'><a href='https://github.com/DietrichGebert/ponytail' class='text-blue-600 hover:underline'>DietrichGebert/ponytail</a> ⭐ 210040</li>
+<li class='mb-2'><a href='https://github.com/weave-os/router' class='text-blue-600 hover:underline'>weave-os/router</a> ⭐ 6160</li>
+<li class='mb-2'><a href='https://github.com/twobirdsfly/Hentai-Park' class='text-blue-600 hover:underline'>twobirdsfly/Hentai-Park</a> ⭐ 9191</li>
+
