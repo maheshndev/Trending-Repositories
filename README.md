@@ -6104,3 +6104,19 @@
 <li class='mb-2'><a href='https://github.com/weave-os/router' class='text-blue-600 hover:underline'>weave-os/router</a> ⭐ 6160</li>
 <li class='mb-2'><a href='https://github.com/twobirdsfly/Hentai-Park' class='text-blue-600 hover:underline'>twobirdsfly/Hentai-Park</a> ⭐ 9191</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-13
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/mksglu/context-mode' class='text-blue-600 hover:underline'>mksglu/context-mode</a> ⭐ 38402</li>
+<li class='mb-2'><a href='https://github.com/DietrichGebert/ponytail' class='text-blue-600 hover:underline'>DietrichGebert/ponytail</a> ⭐ 211207</li>
+<li class='mb-2'><a href='https://github.com/cloudflare/security-audit-skill' class='text-blue-600 hover:underline'>cloudflare/security-audit-skill</a> ⭐ 86618</li>
+<li class='mb-2'><a href='https://github.com/twobirdsfly/Hentai-Park' class='text-blue-600 hover:underline'>twobirdsfly/Hentai-Park</a> ⭐ 10630</li>
+<li class='mb-2'><a href='https://github.com/koala73/worldmonitor' class='text-blue-600 hover:underline'>koala73/worldmonitor</a> ⭐ 93803</li>
+<li class='mb-2'><a href='https://github.com/KeygraphHQ/shannon' class='text-blue-600 hover:underline'>KeygraphHQ/shannon</a> ⭐ 53102</li>
+<li class='mb-2'><a href='https://github.com/AlexsJones/llmfit' class='text-blue-600 hover:underline'>AlexsJones/llmfit</a> ⭐ 39985</li>
+<li class='mb-2'><a href='https://github.com/NousResearch/hermes-agent' class='text-blue-600 hover:underline'>NousResearch/hermes-agent</a> ⭐ 271370</li>
+<li class='mb-2'><a href='https://github.com/shiyu-coder/Kronos' class='text-blue-600 hover:underline'>shiyu-coder/Kronos</a> ⭐ 48899</li>
+<li class='mb-2'><a href='https://github.com/MervinPraison/PraisonAI' class='text-blue-600 hover:underline'>MervinPraison/PraisonAI</a> ⭐ 10155</li>
+<li class='mb-2'><a href='https://github.com/antoniaci/blackbird' class='text-blue-600 hover:underline'>antoniaci/blackbird</a> ⭐ 10563</li>
+<li class='mb-2'><a href='https://github.com/abhinavxd/libredesk' class='text-blue-600 hover:underline'>abhinavxd/libredesk</a> ⭐ 3826</li>
+
