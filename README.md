@@ -6120,3 +6120,20 @@
 <li class='mb-2'><a href='https://github.com/antoniaci/blackbird' class='text-blue-600 hover:underline'>antoniaci/blackbird</a> ⭐ 10563</li>
 <li class='mb-2'><a href='https://github.com/abhinavxd/libredesk' class='text-blue-600 hover:underline'>abhinavxd/libredesk</a> ⭐ 3826</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-14
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/heygen-com/hyperframes' class='text-blue-600 hover:underline'>heygen-com/hyperframes</a> ⭐ 102763</li>
+<li class='mb-2'><a href='https://github.com/mksglu/context-mode' class='text-blue-600 hover:underline'>mksglu/context-mode</a> ⭐ 39916</li>
+<li class='mb-2'><a href='https://github.com/abhinavxd/libredesk' class='text-blue-600 hover:underline'>abhinavxd/libredesk</a> ⭐ 4632</li>
+<li class='mb-2'><a href='https://github.com/horizon-rust/horizon' class='text-blue-600 hover:underline'>horizon-rust/horizon</a> ⭐ 12310</li>
+<li class='mb-2'><a href='https://github.com/openai/skills' class='text-blue-600 hover:underline'>openai/skills</a> ⭐ 29656</li>
+<li class='mb-2'><a href='https://github.com/Alishahryar1/free-claude-code' class='text-blue-600 hover:underline'>Alishahryar1/free-claude-code</a> ⭐ 79658</li>
+<li class='mb-2'><a href='https://github.com/twobirdsfly/Hentai-Park' class='text-blue-600 hover:underline'>twobirdsfly/Hentai-Park</a> ⭐ 14116</li>
+<li class='mb-2'><a href='https://github.com/AlexsJones/llmfit' class='text-blue-600 hover:underline'>AlexsJones/llmfit</a> ⭐ 40555</li>
+<li class='mb-2'><a href='https://github.com/KeygraphHQ/shannon' class='text-blue-600 hover:underline'>KeygraphHQ/shannon</a> ⭐ 53796</li>
+<li class='mb-2'><a href='https://github.com/NousResearch/hermes-agent' class='text-blue-600 hover:underline'>NousResearch/hermes-agent</a> ⭐ 272016</li>
+<li class='mb-2'><a href='https://github.com/qbittorrent/qBittorrent' class='text-blue-600 hover:underline'>qbittorrent/qBittorrent</a> ⭐ 42488</li>
+<li class='mb-2'><a href='https://github.com/openai/openai-cookbook' class='text-blue-600 hover:underline'>openai/openai-cookbook</a> ⭐ 77954</li>
+<li class='mb-2'><a href='https://github.com/Genymobile/scrcpy' class='text-blue-600 hover:underline'>Genymobile/scrcpy</a> ⭐ 157491</li>
+
