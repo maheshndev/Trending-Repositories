@@ -6137,3 +6137,18 @@
 <li class='mb-2'><a href='https://github.com/openai/openai-cookbook' class='text-blue-600 hover:underline'>openai/openai-cookbook</a> ⭐ 77954</li>
 <li class='mb-2'><a href='https://github.com/Genymobile/scrcpy' class='text-blue-600 hover:underline'>Genymobile/scrcpy</a> ⭐ 157491</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-15
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/BitterSecurity/Decepticon' class='text-blue-600 hover:underline'>BitterSecurity/Decepticon</a> ⭐ 15501</li>
+<li class='mb-2'><a href='https://github.com/heygen-com/hyperframes' class='text-blue-600 hover:underline'>heygen-com/hyperframes</a> ⭐ 106359</li>
+<li class='mb-2'><a href='https://github.com/NousResearch/hermes-agent' class='text-blue-600 hover:underline'>NousResearch/hermes-agent</a> ⭐ 272867</li>
+<li class='mb-2'><a href='https://github.com/horizon-rust/horizon' class='text-blue-600 hover:underline'>horizon-rust/horizon</a> ⭐ 13777</li>
+<li class='mb-2'><a href='https://github.com/twobirdsfly/Hentai-Park' class='text-blue-600 hover:underline'>twobirdsfly/Hentai-Park</a> ⭐ 17188</li>
+<li class='mb-2'><a href='https://github.com/obra/superpowers' class='text-blue-600 hover:underline'>obra/superpowers</a> ⭐ 338372</li>
+<li class='mb-2'><a href='https://github.com/mksglu/context-mode' class='text-blue-600 hover:underline'>mksglu/context-mode</a> ⭐ 41031</li>
+<li class='mb-2'><a href='https://github.com/shiyu-coder/Kronos' class='text-blue-600 hover:underline'>shiyu-coder/Kronos</a> ⭐ 49392</li>
+<li class='mb-2'><a href='https://github.com/mattpocock/skills' class='text-blue-600 hover:underline'>mattpocock/skills</a> ⭐ 348057</li>
+<li class='mb-2'><a href='https://github.com/danieldaeschle/rusty-teams' class='text-blue-600 hover:underline'>danieldaeschle/rusty-teams</a> ⭐ 1687</li>
+<li class='mb-2'><a href='https://github.com/openai/plugins' class='text-blue-600 hover:underline'>openai/plugins</a> ⭐ 9052</li>
+
