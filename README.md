@@ -6168,3 +6168,19 @@
 <li class='mb-2'><a href='https://github.com/aquasecurity/trivy' class='text-blue-600 hover:underline'>aquasecurity/trivy</a> ⭐ 40293</li>
 <li class='mb-2'><a href='https://github.com/gofiber/fiber' class='text-blue-600 hover:underline'>gofiber/fiber</a> ⭐ 40453</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-17
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/openai/plugins' class='text-blue-600 hover:underline'>openai/plugins</a> ⭐ 10337</li>
+<li class='mb-2'><a href='https://github.com/danieldaeschle/rusty-teams' class='text-blue-600 hover:underline'>danieldaeschle/rusty-teams</a> ⭐ 2700</li>
+<li class='mb-2'><a href='https://github.com/heygen-com/hyperframes' class='text-blue-600 hover:underline'>heygen-com/hyperframes</a> ⭐ 108878</li>
+<li class='mb-2'><a href='https://github.com/shanraisshan/claude-code-best-practice' class='text-blue-600 hover:underline'>shanraisshan/claude-code-best-practice</a> ⭐ 71545</li>
+<li class='mb-2'><a href='https://github.com/mattpocock/skills' class='text-blue-600 hover:underline'>mattpocock/skills</a> ⭐ 349869</li>
+<li class='mb-2'><a href='https://github.com/BitterSecurity/Decepticon' class='text-blue-600 hover:underline'>BitterSecurity/Decepticon</a> ⭐ 18188</li>
+<li class='mb-2'><a href='https://github.com/Zaneris/passenger' class='text-blue-600 hover:underline'>Zaneris/passenger</a> ⭐ 1948</li>
+<li class='mb-2'><a href='https://github.com/horizon-rust/horizon' class='text-blue-600 hover:underline'>horizon-rust/horizon</a> ⭐ 14922</li>
+<li class='mb-2'><a href='https://github.com/jamwithai/production-agentic-rag-course' class='text-blue-600 hover:underline'>jamwithai/production-agentic-rag-course</a> ⭐ 10996</li>
+<li class='mb-2'><a href='https://github.com/vllm-project/vllm-ascend' class='text-blue-600 hover:underline'>vllm-project/vllm-ascend</a> ⭐ 3401</li>
+<li class='mb-2'><a href='https://github.com/aquasecurity/trivy' class='text-blue-600 hover:underline'>aquasecurity/trivy</a> ⭐ 40561</li>
+<li class='mb-2'><a href='https://github.com/gofiber/fiber' class='text-blue-600 hover:underline'>gofiber/fiber</a> ⭐ 40751</li>
+
