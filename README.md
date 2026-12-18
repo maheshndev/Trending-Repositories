@@ -6184,3 +6184,18 @@
 <li class='mb-2'><a href='https://github.com/aquasecurity/trivy' class='text-blue-600 hover:underline'>aquasecurity/trivy</a> ⭐ 40561</li>
 <li class='mb-2'><a href='https://github.com/gofiber/fiber' class='text-blue-600 hover:underline'>gofiber/fiber</a> ⭐ 40751</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-18
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/openai/plugins' class='text-blue-600 hover:underline'>openai/plugins</a> ⭐ 11425</li>
+<li class='mb-2'><a href='https://github.com/mattpocock/skills' class='text-blue-600 hover:underline'>mattpocock/skills</a> ⭐ 351060</li>
+<li class='mb-2'><a href='https://github.com/shanraisshan/claude-code-best-practice' class='text-blue-600 hover:underline'>shanraisshan/claude-code-best-practice</a> ⭐ 72709</li>
+<li class='mb-2'><a href='https://github.com/google-gemini/gemini-skills' class='text-blue-600 hover:underline'>google-gemini/gemini-skills</a> ⭐ 6101</li>
+<li class='mb-2'><a href='https://github.com/danieldaeschle/rusty-teams' class='text-blue-600 hover:underline'>danieldaeschle/rusty-teams</a> ⭐ 3100</li>
+<li class='mb-2'><a href='https://github.com/gofiber/fiber' class='text-blue-600 hover:underline'>gofiber/fiber</a> ⭐ 41013</li>
+<li class='mb-2'><a href='https://github.com/commaai/openpilot' class='text-blue-600 hover:underline'>commaai/openpilot</a> ⭐ 65441</li>
+<li class='mb-2'><a href='https://github.com/aquasecurity/trivy' class='text-blue-600 hover:underline'>aquasecurity/trivy</a> ⭐ 40871</li>
+<li class='mb-2'><a href='https://github.com/Zaneris/passenger' class='text-blue-600 hover:underline'>Zaneris/passenger</a> ⭐ 2192</li>
+<li class='mb-2'><a href='https://github.com/BitterSecurity/Decepticon' class='text-blue-600 hover:underline'>BitterSecurity/Decepticon</a> ⭐ 19338</li>
+<li class='mb-2'><a href='https://github.com/obra/superpowers' class='text-blue-600 hover:underline'>obra/superpowers</a> ⭐ 339893</li>
+
