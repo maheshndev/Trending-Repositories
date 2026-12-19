@@ -6199,3 +6199,20 @@
 <li class='mb-2'><a href='https://github.com/BitterSecurity/Decepticon' class='text-blue-600 hover:underline'>BitterSecurity/Decepticon</a> ⭐ 19338</li>
 <li class='mb-2'><a href='https://github.com/obra/superpowers' class='text-blue-600 hover:underline'>obra/superpowers</a> ⭐ 339893</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-19
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/mattpocock/skills' class='text-blue-600 hover:underline'>mattpocock/skills</a> ⭐ 352179</li>
+<li class='mb-2'><a href='https://github.com/Leonxlnx/cinetic' class='text-blue-600 hover:underline'>Leonxlnx/cinetic</a> ⭐ 4188</li>
+<li class='mb-2'><a href='https://github.com/openai/plugins' class='text-blue-600 hover:underline'>openai/plugins</a> ⭐ 12061</li>
+<li class='mb-2'><a href='https://github.com/php/php-src' class='text-blue-600 hover:underline'>php/php-src</a> ⭐ 41999</li>
+<li class='mb-2'><a href='https://github.com/google-gemini/gemini-skills' class='text-blue-600 hover:underline'>google-gemini/gemini-skills</a> ⭐ 6637</li>
+<li class='mb-2'><a href='https://github.com/commaai/openpilot' class='text-blue-600 hover:underline'>commaai/openpilot</a> ⭐ 65879</li>
+<li class='mb-2'><a href='https://github.com/shanraisshan/claude-code-best-practice' class='text-blue-600 hover:underline'>shanraisshan/claude-code-best-practice</a> ⭐ 73684</li>
+<li class='mb-2'><a href='https://github.com/obra/superpowers' class='text-blue-600 hover:underline'>obra/superpowers</a> ⭐ 340507</li>
+<li class='mb-2'><a href='https://github.com/unitycatalog/unitycatalog' class='text-blue-600 hover:underline'>unitycatalog/unitycatalog</a> ⭐ 4078</li>
+<li class='mb-2'><a href='https://github.com/fastrepl/anarlog' class='text-blue-600 hover:underline'>fastrepl/anarlog</a> ⭐ 10632</li>
+<li class='mb-2'><a href='https://github.com/aquasecurity/trivy' class='text-blue-600 hover:underline'>aquasecurity/trivy</a> ⭐ 41130</li>
+<li class='mb-2'><a href='https://github.com/vllm-project/vllm-ascend' class='text-blue-600 hover:underline'>vllm-project/vllm-ascend</a> ⭐ 3524</li>
+<li class='mb-2'><a href='https://github.com/NVIDIA/physicsnemo' class='text-blue-600 hover:underline'>NVIDIA/physicsnemo</a> ⭐ 3858</li>
+
