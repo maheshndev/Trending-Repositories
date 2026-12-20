@@ -6216,3 +6216,21 @@
 <li class='mb-2'><a href='https://github.com/vllm-project/vllm-ascend' class='text-blue-600 hover:underline'>vllm-project/vllm-ascend</a> ⭐ 3524</li>
 <li class='mb-2'><a href='https://github.com/NVIDIA/physicsnemo' class='text-blue-600 hover:underline'>NVIDIA/physicsnemo</a> ⭐ 3858</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-20
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/google/GNM' class='text-blue-600 hover:underline'>google/GNM</a> ⭐ 3086</li>
+<li class='mb-2'><a href='https://github.com/Leonxlnx/cinetic' class='text-blue-600 hover:underline'>Leonxlnx/cinetic</a> ⭐ 5492</li>
+<li class='mb-2'><a href='https://github.com/sickn33/agentic-awesome-skills' class='text-blue-600 hover:underline'>sickn33/agentic-awesome-skills</a> ⭐ 52226</li>
+<li class='mb-2'><a href='https://github.com/HiveForensics-AI/knolo-core' class='text-blue-600 hover:underline'>HiveForensics-AI/knolo-core</a> ⭐ 500</li>
+<li class='mb-2'><a href='https://github.com/mattpocock/skills' class='text-blue-600 hover:underline'>mattpocock/skills</a> ⭐ 353163</li>
+<li class='mb-2'><a href='https://github.com/commaai/openpilot' class='text-blue-600 hover:underline'>commaai/openpilot</a> ⭐ 66242</li>
+<li class='mb-2'><a href='https://github.com/fastrepl/anarlog' class='text-blue-600 hover:underline'>fastrepl/anarlog</a> ⭐ 11158</li>
+<li class='mb-2'><a href='https://github.com/NVIDIA/physicsnemo' class='text-blue-600 hover:underline'>NVIDIA/physicsnemo</a> ⭐ 4159</li>
+<li class='mb-2'><a href='https://github.com/antirez/ds4' class='text-blue-600 hover:underline'>antirez/ds4</a> ⭐ 24888</li>
+<li class='mb-2'><a href='https://github.com/0x4m4/hexstrike-ai' class='text-blue-600 hover:underline'>0x4m4/hexstrike-ai</a> ⭐ 15818</li>
+<li class='mb-2'><a href='https://github.com/seemoo-lab/openhaystack' class='text-blue-600 hover:underline'>seemoo-lab/openhaystack</a> ⭐ 15001</li>
+<li class='mb-2'><a href='https://github.com/immich-app/immich' class='text-blue-600 hover:underline'>immich-app/immich</a> ⭐ 122389</li>
+<li class='mb-2'><a href='https://github.com/google-gemini/gemini-skills' class='text-blue-600 hover:underline'>google-gemini/gemini-skills</a> ⭐ 7165</li>
+<li class='mb-2'><a href='https://github.com/HKUDS/Vibe-Trading' class='text-blue-600 hover:underline'>HKUDS/Vibe-Trading</a> ⭐ 40785</li>
+
