@@ -6234,3 +6234,20 @@
 <li class='mb-2'><a href='https://github.com/google-gemini/gemini-skills' class='text-blue-600 hover:underline'>google-gemini/gemini-skills</a> ⭐ 7165</li>
 <li class='mb-2'><a href='https://github.com/HKUDS/Vibe-Trading' class='text-blue-600 hover:underline'>HKUDS/Vibe-Trading</a> ⭐ 40785</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-21
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/google/GNM' class='text-blue-600 hover:underline'>google/GNM</a> ⭐ 4597</li>
+<li class='mb-2'><a href='https://github.com/HiveForensics-AI/knolo-core' class='text-blue-600 hover:underline'>HiveForensics-AI/knolo-core</a> ⭐ 915</li>
+<li class='mb-2'><a href='https://github.com/Leonxlnx/cinetic' class='text-blue-600 hover:underline'>Leonxlnx/cinetic</a> ⭐ 7241</li>
+<li class='mb-2'><a href='https://github.com/ag-ui-protocol/ag-ui' class='text-blue-600 hover:underline'>ag-ui-protocol/ag-ui</a> ⭐ 23456</li>
+<li class='mb-2'><a href='https://github.com/1jehuang/jcode' class='text-blue-600 hover:underline'>1jehuang/jcode</a> ⭐ 23154</li>
+<li class='mb-2'><a href='https://github.com/antirez/ds4' class='text-blue-600 hover:underline'>antirez/ds4</a> ⭐ 25108</li>
+<li class='mb-2'><a href='https://github.com/sickn33/agentic-awesome-skills' class='text-blue-600 hover:underline'>sickn33/agentic-awesome-skills</a> ⭐ 52932</li>
+<li class='mb-2'><a href='https://github.com/google-research/harness2' class='text-blue-600 hover:underline'>google-research/harness2</a> ⭐ 31105</li>
+<li class='mb-2'><a href='https://github.com/SnailSploit/Claude-Red' class='text-blue-600 hover:underline'>SnailSploit/Claude-Red</a> ⭐ 13065</li>
+<li class='mb-2'><a href='https://github.com/fastrepl/anarlog' class='text-blue-600 hover:underline'>fastrepl/anarlog</a> ⭐ 11930</li>
+<li class='mb-2'><a href='https://github.com/immich-app/immich' class='text-blue-600 hover:underline'>immich-app/immich</a> ⭐ 123099</li>
+<li class='mb-2'><a href='https://github.com/openhackai/OpenHack' class='text-blue-600 hover:underline'>openhackai/OpenHack</a> ⭐ 3136</li>
+<li class='mb-2'><a href='https://github.com/debpalash/VoiceStudio' class='text-blue-600 hover:underline'>debpalash/VoiceStudio</a> ⭐ 131775</li>
+
