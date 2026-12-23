@@ -6272,3 +6272,27 @@
 <li class='mb-2'><a href='https://github.com/ZhuLinsen/daily_stock_analysis' class='text-blue-600 hover:underline'>ZhuLinsen/daily_stock_analysis</a> ⭐ 78304</li>
 <li class='mb-2'><a href='https://github.com/MengTo/Skills' class='text-blue-600 hover:underline'>MengTo/Skills</a> ⭐ 12644</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-23
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/NVIDIA/NOCA' class='text-blue-600 hover:underline'>NVIDIA/NOCA</a> ⭐ 9306</li>
+<li class='mb-2'><a href='https://github.com/google/GNM' class='text-blue-600 hover:underline'>google/GNM</a> ⭐ 8407</li>
+<li class='mb-2'><a href='https://github.com/deepseek-ai/3FS' class='text-blue-600 hover:underline'>deepseek-ai/3FS</a> ⭐ 12235</li>
+<li class='mb-2'><a href='https://github.com/google/skills' class='text-blue-600 hover:underline'>google/skills</a> ⭐ 26807</li>
+<li class='mb-2'><a href='https://github.com/sickn33/agentic-awesome-skills' class='text-blue-600 hover:underline'>sickn33/agentic-awesome-skills</a> ⭐ 54298</li>
+<li class='mb-2'><a href='https://github.com/HKUDS/Vibe-Trading' class='text-blue-600 hover:underline'>HKUDS/Vibe-Trading</a> ⭐ 42579</li>
+<li class='mb-2'><a href='https://github.com/NVIDIA/garak' class='text-blue-600 hover:underline'>NVIDIA/garak</a> ⭐ 12615</li>
+<li class='mb-2'><a href='https://github.com/google-research/harness2' class='text-blue-600 hover:underline'>google-research/harness2</a> ⭐ 32582</li>
+<li class='mb-2'><a href='https://github.com/alibaba/open-code-review' class='text-blue-600 hover:underline'>alibaba/open-code-review</a> ⭐ 60084</li>
+<li class='mb-2'><a href='https://github.com/openhackai/OpenHack' class='text-blue-600 hover:underline'>openhackai/OpenHack</a> ⭐ 5154</li>
+<li class='mb-2'><a href='https://github.com/MengTo/Skills' class='text-blue-600 hover:underline'>MengTo/Skills</a> ⭐ 13265</li>
+<li class='mb-2'><a href='https://github.com/1jehuang/jcode' class='text-blue-600 hover:underline'>1jehuang/jcode</a> ⭐ 23791</li>
+<li class='mb-2'><a href='https://github.com/twbs/bootstrap' class='text-blue-600 hover:underline'>twbs/bootstrap</a> ⭐ 175462</li>
+<li class='mb-2'><a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill' class='text-blue-600 hover:underline'>nextlevelbuilder/ui-ux-pro-max-skill</a> ⭐ 167568</li>
+<li class='mb-2'><a href='https://github.com/fastrepl/anarlog' class='text-blue-600 hover:underline'>fastrepl/anarlog</a> ⭐ 13366</li>
+<li class='mb-2'><a href='https://github.com/earendil-works/pi' class='text-blue-600 hover:underline'>earendil-works/pi</a> ⭐ 128632</li>
+<li class='mb-2'><a href='https://github.com/Jakubantalik/transitions.dev' class='text-blue-600 hover:underline'>Jakubantalik/transitions.dev</a> ⭐ 7565</li>
+<li class='mb-2'><a href='https://github.com/vitejs/vite' class='text-blue-600 hover:underline'>vitejs/vite</a> ⭐ 84848</li>
+<li class='mb-2'><a href='https://github.com/Leonxlnx/cinetic' class='text-blue-600 hover:underline'>Leonxlnx/cinetic</a> ⭐ 10678</li>
+<li class='mb-2'><a href='https://github.com/hacksider/Deep-Live-Cam' class='text-blue-600 hover:underline'>hacksider/Deep-Live-Cam</a> ⭐ 100838</li>
+
