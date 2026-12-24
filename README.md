@@ -6296,3 +6296,30 @@
 <li class='mb-2'><a href='https://github.com/Leonxlnx/cinetic' class='text-blue-600 hover:underline'>Leonxlnx/cinetic</a> ⭐ 10678</li>
 <li class='mb-2'><a href='https://github.com/hacksider/Deep-Live-Cam' class='text-blue-600 hover:underline'>hacksider/Deep-Live-Cam</a> ⭐ 100838</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-24
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/mlflow/mlflow' class='text-blue-600 hover:underline'>mlflow/mlflow</a> ⭐ 29681</li>
+<li class='mb-2'><a href='https://github.com/pydantic/pydantic' class='text-blue-600 hover:underline'>pydantic/pydantic</a> ⭐ 30258</li>
+<li class='mb-2'><a href='https://github.com/apache/kafka' class='text-blue-600 hover:underline'>apache/kafka</a> ⭐ 34485</li>
+<li class='mb-2'><a href='https://github.com/solidjs/solid' class='text-blue-600 hover:underline'>solidjs/solid</a> ⭐ 37225</li>
+<li class='mb-2'><a href='https://github.com/sveltejs/svelte' class='text-blue-600 hover:underline'>sveltejs/svelte</a> ⭐ 90269</li>
+<li class='mb-2'><a href='https://github.com/golang/go' class='text-blue-600 hover:underline'>golang/go</a> ⭐ 138438</li>
+<li class='mb-2'><a href='https://github.com/dmlc/xgboost' class='text-blue-600 hover:underline'>dmlc/xgboost</a> ⭐ 29199</li>
+<li class='mb-2'><a href='https://github.com/vllm-project/vllm' class='text-blue-600 hover:underline'>vllm-project/vllm</a> ⭐ 99454</li>
+<li class='mb-2'><a href='https://github.com/n8n-io/n8n' class='text-blue-600 hover:underline'>n8n-io/n8n</a> ⭐ 215223</li>
+<li class='mb-2'><a href='https://github.com/electron/electron' class='text-blue-600 hover:underline'>electron/electron</a> ⭐ 124558</li>
+<li class='mb-2'><a href='https://github.com/eslint/eslint' class='text-blue-600 hover:underline'>eslint/eslint</a> ⭐ 27792</li>
+<li class='mb-2'><a href='https://github.com/ruvnet/RuView' class='text-blue-600 hover:underline'>ruvnet/RuView</a> ⭐ 110167</li>
+<li class='mb-2'><a href='https://github.com/gohugoio/hugo' class='text-blue-600 hover:underline'>gohugoio/hugo</a> ⭐ 90942</li>
+<li class='mb-2'><a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill' class='text-blue-600 hover:underline'>nextlevelbuilder/ui-ux-pro-max-skill</a> ⭐ 168781</li>
+<li class='mb-2'><a href='https://github.com/mongodb/mongo' class='text-blue-600 hover:underline'>mongodb/mongo</a> ⭐ 28810</li>
+<li class='mb-2'><a href='https://github.com/keycloak/keycloak' class='text-blue-600 hover:underline'>keycloak/keycloak</a> ⭐ 38646</li>
+<li class='mb-2'><a href='https://github.com/kalil0321/reverse-api-engineer' class='text-blue-600 hover:underline'>kalil0321/reverse-api-engineer</a> ⭐ 8873</li>
+<li class='mb-2'><a href='https://github.com/NVIDIA/NOCA' class='text-blue-600 hover:underline'>NVIDIA/NOCA</a> ⭐ 11386</li>
+<li class='mb-2'><a href='https://github.com/earendil-works/pi' class='text-blue-600 hover:underline'>earendil-works/pi</a> ⭐ 129056</li>
+<li class='mb-2'><a href='https://github.com/appwrite/appwrite' class='text-blue-600 hover:underline'>appwrite/appwrite</a> ⭐ 59270</li>
+<li class='mb-2'><a href='https://github.com/alibaba/open-code-review' class='text-blue-600 hover:underline'>alibaba/open-code-review</a> ⭐ 60483</li>
+<li class='mb-2'><a href='https://github.com/mrdoob/three.js' class='text-blue-600 hover:underline'>mrdoob/three.js</a> ⭐ 122376</li>
+<li class='mb-2'><a href='https://github.com/evanw/esbuild' class='text-blue-600 hover:underline'>evanw/esbuild</a> ⭐ 40350</li>
+
