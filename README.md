@@ -6323,3 +6323,25 @@
 <li class='mb-2'><a href='https://github.com/mrdoob/three.js' class='text-blue-600 hover:underline'>mrdoob/three.js</a> ⭐ 122376</li>
 <li class='mb-2'><a href='https://github.com/evanw/esbuild' class='text-blue-600 hover:underline'>evanw/esbuild</a> ⭐ 40350</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-25
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill' class='text-blue-600 hover:underline'>nextlevelbuilder/ui-ux-pro-max-skill</a> ⭐ 170416</li>
+<li class='mb-2'><a href='https://github.com/google-gemini/demolab' class='text-blue-600 hover:underline'>google-gemini/demolab</a> ⭐ 9557</li>
+<li class='mb-2'><a href='https://github.com/google/skills' class='text-blue-600 hover:underline'>google/skills</a> ⭐ 27519</li>
+<li class='mb-2'><a href='https://github.com/NVIDIA/NOCA' class='text-blue-600 hover:underline'>NVIDIA/NOCA</a> ⭐ 12485</li>
+<li class='mb-2'><a href='https://github.com/earendil-works/pi' class='text-blue-600 hover:underline'>earendil-works/pi</a> ⭐ 129488</li>
+<li class='mb-2'><a href='https://github.com/stablyai/orca' class='text-blue-600 hover:underline'>stablyai/orca</a> ⭐ 211454</li>
+<li class='mb-2'><a href='https://github.com/kalil0321/reverse-api-engineer' class='text-blue-600 hover:underline'>kalil0321/reverse-api-engineer</a> ⭐ 10311</li>
+<li class='mb-2'><a href='https://github.com/f/prompts.chat' class='text-blue-600 hover:underline'>f/prompts.chat</a> ⭐ 181267</li>
+<li class='mb-2'><a href='https://github.com/hacksider/Deep-Live-Cam' class='text-blue-600 hover:underline'>hacksider/Deep-Live-Cam</a> ⭐ 102059</li>
+<li class='mb-2'><a href='https://github.com/alibaba/open-code-review' class='text-blue-600 hover:underline'>alibaba/open-code-review</a> ⭐ 60932</li>
+<li class='mb-2'><a href='https://github.com/BerriAI/litellm' class='text-blue-600 hover:underline'>BerriAI/litellm</a> ⭐ 65826</li>
+<li class='mb-2'><a href='https://github.com/fastrepl/anarlog' class='text-blue-600 hover:underline'>fastrepl/anarlog</a> ⭐ 14258</li>
+<li class='mb-2'><a href='https://github.com/anthropics/skills' class='text-blue-600 hover:underline'>anthropics/skills</a> ⭐ 211980</li>
+<li class='mb-2'><a href='https://github.com/pingdotgg/t3code' class='text-blue-600 hover:underline'>pingdotgg/t3code</a> ⭐ 111217</li>
+<li class='mb-2'><a href='https://github.com/anthropics/sandbox-runtime' class='text-blue-600 hover:underline'>anthropics/sandbox-runtime</a> ⭐ 8457</li>
+<li class='mb-2'><a href='https://github.com/pydantic/monty' class='text-blue-600 hover:underline'>pydantic/monty</a> ⭐ 9920</li>
+<li class='mb-2'><a href='https://github.com/Thysrael/Horizon' class='text-blue-600 hover:underline'>Thysrael/Horizon</a> ⭐ 17164</li>
+<li class='mb-2'><a href='https://github.com/x119/OpenIHU' class='text-blue-600 hover:underline'>x119/OpenIHU</a> ⭐ 258</li>
+
