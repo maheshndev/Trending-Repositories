@@ -6345,3 +6345,22 @@
 <li class='mb-2'><a href='https://github.com/Thysrael/Horizon' class='text-blue-600 hover:underline'>Thysrael/Horizon</a> ⭐ 17164</li>
 <li class='mb-2'><a href='https://github.com/x119/OpenIHU' class='text-blue-600 hover:underline'>x119/OpenIHU</a> ⭐ 258</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-26
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/Thysrael/Horizon' class='text-blue-600 hover:underline'>Thysrael/Horizon</a> ⭐ 18380</li>
+<li class='mb-2'><a href='https://github.com/ccch1mneyyy/dsh-Go' class='text-blue-600 hover:underline'>ccch1mneyyy/dsh-Go</a> ⭐ 78116</li>
+<li class='mb-2'><a href='https://github.com/google-gemini/demolab' class='text-blue-600 hover:underline'>google-gemini/demolab</a> ⭐ 10295</li>
+<li class='mb-2'><a href='https://github.com/alibaba/open-code-review' class='text-blue-600 hover:underline'>alibaba/open-code-review</a> ⭐ 61339</li>
+<li class='mb-2'><a href='https://github.com/mlflow/mlflow' class='text-blue-600 hover:underline'>mlflow/mlflow</a> ⭐ 30373</li>
+<li class='mb-2'><a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill' class='text-blue-600 hover:underline'>nextlevelbuilder/ui-ux-pro-max-skill</a> ⭐ 171972</li>
+<li class='mb-2'><a href='https://github.com/kalil0321/reverse-api-engineer' class='text-blue-600 hover:underline'>kalil0321/reverse-api-engineer</a> ⭐ 11776</li>
+<li class='mb-2'><a href='https://github.com/Gamer92000/echo-dot-assist' class='text-blue-600 hover:underline'>Gamer92000/echo-dot-assist</a> ⭐ 3826</li>
+<li class='mb-2'><a href='https://github.com/ccch1mneyyy/dsh-TUI' class='text-blue-600 hover:underline'>ccch1mneyyy/dsh-TUI</a> ⭐ 9722</li>
+<li class='mb-2'><a href='https://github.com/pydantic/monty' class='text-blue-600 hover:underline'>pydantic/monty</a> ⭐ 10286</li>
+<li class='mb-2'><a href='https://github.com/armanlife/arman-vpn-client' class='text-blue-600 hover:underline'>armanlife/arman-vpn-client</a> ⭐ 2570</li>
+<li class='mb-2'><a href='https://github.com/thesysdev/openui' class='text-blue-600 hover:underline'>thesysdev/openui</a> ⭐ 26160</li>
+<li class='mb-2'><a href='https://github.com/BerriAI/litellm' class='text-blue-600 hover:underline'>BerriAI/litellm</a> ⭐ 66092</li>
+<li class='mb-2'><a href='https://github.com/0x0funky/agent-sprite-forge' class='text-blue-600 hover:underline'>0x0funky/agent-sprite-forge</a> ⭐ 7507</li>
+<li class='mb-2'><a href='https://github.com/pingdotgg/t3code' class='text-blue-600 hover:underline'>pingdotgg/t3code</a> ⭐ 112458</li>
+
