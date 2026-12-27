@@ -6364,3 +6364,22 @@
 <li class='mb-2'><a href='https://github.com/0x0funky/agent-sprite-forge' class='text-blue-600 hover:underline'>0x0funky/agent-sprite-forge</a> ⭐ 7507</li>
 <li class='mb-2'><a href='https://github.com/pingdotgg/t3code' class='text-blue-600 hover:underline'>pingdotgg/t3code</a> ⭐ 112458</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-27
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/Thysrael/Horizon' class='text-blue-600 hover:underline'>Thysrael/Horizon</a> ⭐ 19838</li>
+<li class='mb-2'><a href='https://github.com/0x0funky/agent-sprite-forge' class='text-blue-600 hover:underline'>0x0funky/agent-sprite-forge</a> ⭐ 8174</li>
+<li class='mb-2'><a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill' class='text-blue-600 hover:underline'>nextlevelbuilder/ui-ux-pro-max-skill</a> ⭐ 173187</li>
+<li class='mb-2'><a href='https://github.com/google/or-tools' class='text-blue-600 hover:underline'>google/or-tools</a> ⭐ 15419</li>
+<li class='mb-2'><a href='https://github.com/kalil0321/reverse-api-engineer' class='text-blue-600 hover:underline'>kalil0321/reverse-api-engineer</a> ⭐ 13136</li>
+<li class='mb-2'><a href='https://github.com/anthropics/claude-code-action' class='text-blue-600 hover:underline'>anthropics/claude-code-action</a> ⭐ 11058</li>
+<li class='mb-2'><a href='https://github.com/thesysdev/openui' class='text-blue-600 hover:underline'>thesysdev/openui</a> ⭐ 26923</li>
+<li class='mb-2'><a href='https://github.com/alibaba/open-code-review' class='text-blue-600 hover:underline'>alibaba/open-code-review</a> ⭐ 61963</li>
+<li class='mb-2'><a href='https://github.com/google-gemini/demolab' class='text-blue-600 hover:underline'>google-gemini/demolab</a> ⭐ 10857</li>
+<li class='mb-2'><a href='https://github.com/future-agi/future-agi' class='text-blue-600 hover:underline'>future-agi/future-agi</a> ⭐ 6561</li>
+<li class='mb-2'><a href='https://github.com/sergebulaev/linkedin-skills' class='text-blue-600 hover:underline'>sergebulaev/linkedin-skills</a> ⭐ 7368</li>
+<li class='mb-2'><a href='https://github.com/meta/astryx' class='text-blue-600 hover:underline'>meta/astryx</a> ⭐ 37888</li>
+<li class='mb-2'><a href='https://github.com/RxinnotRstar/Rxinns-video-museum' class='text-blue-600 hover:underline'>RxinnotRstar/Rxinns-video-museum</a> ⭐ 6403</li>
+<li class='mb-2'><a href='https://github.com/opendatalab/MinerU' class='text-blue-600 hover:underline'>opendatalab/MinerU</a> ⭐ 86469</li>
+<li class='mb-2'><a href='https://github.com/agegr/pi-web' class='text-blue-600 hover:underline'>agegr/pi-web</a> ⭐ 9352</li>
+
