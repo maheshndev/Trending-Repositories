@@ -6383,3 +6383,20 @@
 <li class='mb-2'><a href='https://github.com/opendatalab/MinerU' class='text-blue-600 hover:underline'>opendatalab/MinerU</a> ⭐ 86469</li>
 <li class='mb-2'><a href='https://github.com/agegr/pi-web' class='text-blue-600 hover:underline'>agegr/pi-web</a> ⭐ 9352</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-28
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/Thysrael/Horizon' class='text-blue-600 hover:underline'>Thysrael/Horizon</a> ⭐ 21490</li>
+<li class='mb-2'><a href='https://github.com/0x0funky/agent-sprite-forge' class='text-blue-600 hover:underline'>0x0funky/agent-sprite-forge</a> ⭐ 9408</li>
+<li class='mb-2'><a href='https://github.com/Panniantong/Agent-Reach' class='text-blue-600 hover:underline'>Panniantong/Agent-Reach</a> ⭐ 127248</li>
+<li class='mb-2'><a href='https://github.com/sergebulaev/linkedin-skills' class='text-blue-600 hover:underline'>sergebulaev/linkedin-skills</a> ⭐ 8247</li>
+<li class='mb-2'><a href='https://github.com/google/or-tools' class='text-blue-600 hover:underline'>google/or-tools</a> ⭐ 16095</li>
+<li class='mb-2'><a href='https://github.com/opendatalab/MinerU' class='text-blue-600 hover:underline'>opendatalab/MinerU</a> ⭐ 87458</li>
+<li class='mb-2'><a href='https://github.com/google-gemini/demolab' class='text-blue-600 hover:underline'>google-gemini/demolab</a> ⭐ 11431</li>
+<li class='mb-2'><a href='https://github.com/openai/whisper' class='text-blue-600 hover:underline'>openai/whisper</a> ⭐ 116459</li>
+<li class='mb-2'><a href='https://github.com/yushui2022/Moltskin-Browser' class='text-blue-600 hover:underline'>yushui2022/Moltskin-Browser</a> ⭐ 1337</li>
+<li class='mb-2'><a href='https://github.com/HeyPuter/everything' class='text-blue-600 hover:underline'>HeyPuter/everything</a> ⭐ 15010</li>
+<li class='mb-2'><a href='https://github.com/agegr/pi-web' class='text-blue-600 hover:underline'>agegr/pi-web</a> ⭐ 9614</li>
+<li class='mb-2'><a href='https://github.com/lusor-ai/lusor' class='text-blue-600 hover:underline'>lusor-ai/lusor</a> ⭐ 1949</li>
+<li class='mb-2'><a href='https://github.com/NVIDIA/warp' class='text-blue-600 hover:underline'>NVIDIA/warp</a> ⭐ 8200</li>
+
