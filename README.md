@@ -6400,3 +6400,18 @@
 <li class='mb-2'><a href='https://github.com/lusor-ai/lusor' class='text-blue-600 hover:underline'>lusor-ai/lusor</a> ⭐ 1949</li>
 <li class='mb-2'><a href='https://github.com/NVIDIA/warp' class='text-blue-600 hover:underline'>NVIDIA/warp</a> ⭐ 8200</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-29
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/0x0funky/agent-sprite-forge' class='text-blue-600 hover:underline'>0x0funky/agent-sprite-forge</a> ⭐ 11395</li>
+<li class='mb-2'><a href='https://github.com/Thysrael/Horizon' class='text-blue-600 hover:underline'>Thysrael/Horizon</a> ⭐ 22968</li>
+<li class='mb-2'><a href='https://github.com/thisnick/agent-wechat' class='text-blue-600 hover:underline'>thisnick/agent-wechat</a> ⭐ 4200</li>
+<li class='mb-2'><a href='https://github.com/BitterSecurity/Decepticon' class='text-blue-600 hover:underline'>BitterSecurity/Decepticon</a> ⭐ 28726</li>
+<li class='mb-2'><a href='https://github.com/NVIDIA/warp' class='text-blue-600 hover:underline'>NVIDIA/warp</a> ⭐ 8820</li>
+<li class='mb-2'><a href='https://github.com/lusor-ai/lusor' class='text-blue-600 hover:underline'>lusor-ai/lusor</a> ⭐ 2810</li>
+<li class='mb-2'><a href='https://github.com/google/or-tools' class='text-blue-600 hover:underline'>google/or-tools</a> ⭐ 16691</li>
+<li class='mb-2'><a href='https://github.com/yushui2022/Moltskin-Browser' class='text-blue-600 hover:underline'>yushui2022/Moltskin-Browser</a> ⭐ 1856</li>
+<li class='mb-2'><a href='https://github.com/Panniantong/Agent-Reach' class='text-blue-600 hover:underline'>Panniantong/Agent-Reach</a> ⭐ 129079</li>
+<li class='mb-2'><a href='https://github.com/opendatalab/MinerU' class='text-blue-600 hover:underline'>opendatalab/MinerU</a> ⭐ 88603</li>
+<li class='mb-2'><a href='https://github.com/sergebulaev/linkedin-skills' class='text-blue-600 hover:underline'>sergebulaev/linkedin-skills</a> ⭐ 9118</li>
+
