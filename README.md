@@ -6415,3 +6415,18 @@
 <li class='mb-2'><a href='https://github.com/opendatalab/MinerU' class='text-blue-600 hover:underline'>opendatalab/MinerU</a> ⭐ 88603</li>
 <li class='mb-2'><a href='https://github.com/sergebulaev/linkedin-skills' class='text-blue-600 hover:underline'>sergebulaev/linkedin-skills</a> ⭐ 9118</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-30
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/0x0funky/agent-sprite-forge' class='text-blue-600 hover:underline'>0x0funky/agent-sprite-forge</a> ⭐ 13519</li>
+<li class='mb-2'><a href='https://github.com/BitterSecurity/Decepticon' class='text-blue-600 hover:underline'>BitterSecurity/Decepticon</a> ⭐ 30753</li>
+<li class='mb-2'><a href='https://github.com/Thysrael/Horizon' class='text-blue-600 hover:underline'>Thysrael/Horizon</a> ⭐ 24038</li>
+<li class='mb-2'><a href='https://github.com/thisnick/agent-wechat' class='text-blue-600 hover:underline'>thisnick/agent-wechat</a> ⭐ 5389</li>
+<li class='mb-2'><a href='https://github.com/shinyobjectz/raea' class='text-blue-600 hover:underline'>shinyobjectz/raea</a> ⭐ 8156</li>
+<li class='mb-2'><a href='https://github.com/infiniflow/ragflow' class='text-blue-600 hover:underline'>infiniflow/ragflow</a> ⭐ 96807</li>
+<li class='mb-2'><a href='https://github.com/Panniantong/Agent-Reach' class='text-blue-600 hover:underline'>Panniantong/Agent-Reach</a> ⭐ 130582</li>
+<li class='mb-2'><a href='https://github.com/mattpocock/skills' class='text-blue-600 hover:underline'>mattpocock/skills</a> ⭐ 361166</li>
+<li class='mb-2'><a href='https://github.com/pbakaus/impeccable' class='text-blue-600 hover:underline'>pbakaus/impeccable</a> ⭐ 133208</li>
+<li class='mb-2'><a href='https://github.com/HeyPuter/everything' class='text-blue-600 hover:underline'>HeyPuter/everything</a> ⭐ 17920</li>
+<li class='mb-2'><a href='https://github.com/NousResearch/hermes-agent' class='text-blue-600 hover:underline'>NousResearch/hermes-agent</a> ⭐ 277656</li>
+
