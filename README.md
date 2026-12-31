@@ -6430,3 +6430,23 @@
 <li class='mb-2'><a href='https://github.com/HeyPuter/everything' class='text-blue-600 hover:underline'>HeyPuter/everything</a> ⭐ 17920</li>
 <li class='mb-2'><a href='https://github.com/NousResearch/hermes-agent' class='text-blue-600 hover:underline'>NousResearch/hermes-agent</a> ⭐ 277656</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2026-12-31
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/cursor/plugins' class='text-blue-600 hover:underline'>cursor/plugins</a> ⭐ 33110</li>
+<li class='mb-2'><a href='https://github.com/0x0funky/agent-sprite-forge' class='text-blue-600 hover:underline'>0x0funky/agent-sprite-forge</a> ⭐ 15054</li>
+<li class='mb-2'><a href='https://github.com/mattpocock/skills' class='text-blue-600 hover:underline'>mattpocock/skills</a> ⭐ 362671</li>
+<li class='mb-2'><a href='https://github.com/OpenBMB/VoxCPM' class='text-blue-600 hover:underline'>OpenBMB/VoxCPM</a> ⭐ 46884</li>
+<li class='mb-2'><a href='https://github.com/pbakaus/impeccable' class='text-blue-600 hover:underline'>pbakaus/impeccable</a> ⭐ 134202</li>
+<li class='mb-2'><a href='https://github.com/BitterSecurity/Decepticon' class='text-blue-600 hover:underline'>BitterSecurity/Decepticon</a> ⭐ 32373</li>
+<li class='mb-2'><a href='https://github.com/infiniflow/ragflow' class='text-blue-600 hover:underline'>infiniflow/ragflow</a> ⭐ 97324</li>
+<li class='mb-2'><a href='https://github.com/thisnick/agent-wechat' class='text-blue-600 hover:underline'>thisnick/agent-wechat</a> ⭐ 5799</li>
+<li class='mb-2'><a href='https://github.com/coreyhaines31/marketingskills' class='text-blue-600 hover:underline'>coreyhaines31/marketingskills</a> ⭐ 70085</li>
+<li class='mb-2'><a href='https://github.com/opendatalab/MinerU' class='text-blue-600 hover:underline'>opendatalab/MinerU</a> ⭐ 89961</li>
+<li class='mb-2'><a href='https://github.com/firecrawl/firecrawl' class='text-blue-600 hover:underline'>firecrawl/firecrawl</a> ⭐ 226606</li>
+<li class='mb-2'><a href='https://github.com/obra/superpowers' class='text-blue-600 hover:underline'>obra/superpowers</a> ⭐ 346253</li>
+<li class='mb-2'><a href='https://github.com/physicsdolphin/nv-uefi-unlocker' class='text-blue-600 hover:underline'>physicsdolphin/nv-uefi-unlocker</a> ⭐ 6290</li>
+<li class='mb-2'><a href='https://github.com/yushui2022/Moltskin-Browser' class='text-blue-600 hover:underline'>yushui2022/Moltskin-Browser</a> ⭐ 2919</li>
+<li class='mb-2'><a href='https://github.com/NousResearch/hermes-agent' class='text-blue-600 hover:underline'>NousResearch/hermes-agent</a> ⭐ 278357</li>
+<li class='mb-2'><a href='https://github.com/togg53192-cmd/jailbreaks' class='text-blue-600 hover:underline'>togg53192-cmd/jailbreaks</a> ⭐ 33232</li>
+
