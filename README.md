@@ -6450,3 +6450,18 @@
 <li class='mb-2'><a href='https://github.com/NousResearch/hermes-agent' class='text-blue-600 hover:underline'>NousResearch/hermes-agent</a> ⭐ 278357</li>
 <li class='mb-2'><a href='https://github.com/togg53192-cmd/jailbreaks' class='text-blue-600 hover:underline'>togg53192-cmd/jailbreaks</a> ⭐ 33232</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2027-01-01
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/0x0funky/agent-sprite-forge' class='text-blue-600 hover:underline'>0x0funky/agent-sprite-forge</a> ⭐ 16133</li>
+<li class='mb-2'><a href='https://github.com/mattpocock/skills' class='text-blue-600 hover:underline'>mattpocock/skills</a> ⭐ 363777</li>
+<li class='mb-2'><a href='https://github.com/KeygraphHQ/shannon' class='text-blue-600 hover:underline'>KeygraphHQ/shannon</a> ⭐ 56083</li>
+<li class='mb-2'><a href='https://github.com/opendatalab/MinerU' class='text-blue-600 hover:underline'>opendatalab/MinerU</a> ⭐ 90723</li>
+<li class='mb-2'><a href='https://github.com/soxoj/maigret' class='text-blue-600 hover:underline'>soxoj/maigret</a> ⭐ 43087</li>
+<li class='mb-2'><a href='https://github.com/firecrawl/firecrawl' class='text-blue-600 hover:underline'>firecrawl/firecrawl</a> ⭐ 227536</li>
+<li class='mb-2'><a href='https://github.com/shinyobjectz/raea' class='text-blue-600 hover:underline'>shinyobjectz/raea</a> ⭐ 9784</li>
+<li class='mb-2'><a href='https://github.com/hatchet-dev/hatchet' class='text-blue-600 hover:underline'>hatchet-dev/hatchet</a> ⭐ 8831</li>
+<li class='mb-2'><a href='https://github.com/bytedance/deer-flow' class='text-blue-600 hover:underline'>bytedance/deer-flow</a> ⭐ 88392</li>
+<li class='mb-2'><a href='https://github.com/physicsdolphin/nv-uefi-unlocker' class='text-blue-600 hover:underline'>physicsdolphin/nv-uefi-unlocker</a> ⭐ 8034</li>
+<li class='mb-2'><a href='https://github.com/OpenBMB/MiniCPM-o' class='text-blue-600 hover:underline'>OpenBMB/MiniCPM-o</a> ⭐ 28121</li>
+
