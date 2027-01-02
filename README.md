@@ -6465,3 +6465,22 @@
 <li class='mb-2'><a href='https://github.com/physicsdolphin/nv-uefi-unlocker' class='text-blue-600 hover:underline'>physicsdolphin/nv-uefi-unlocker</a> ⭐ 8034</li>
 <li class='mb-2'><a href='https://github.com/OpenBMB/MiniCPM-o' class='text-blue-600 hover:underline'>OpenBMB/MiniCPM-o</a> ⭐ 28121</li>
 
+
+## class='text-2xl font-bold mt-6 mb-4'>Trending On Date 2027-01-02
+<ul class='list-disc ml-6 mb-6'>
+<li class='mb-2'><a href='https://github.com/physicsdolphin/nv-uefi-unlocker' class='text-blue-600 hover:underline'>physicsdolphin/nv-uefi-unlocker</a> ⭐ 9908</li>
+<li class='mb-2'><a href='https://github.com/mattpocock/skills' class='text-blue-600 hover:underline'>mattpocock/skills</a> ⭐ 365103</li>
+<li class='mb-2'><a href='https://github.com/firecrawl/firecrawl' class='text-blue-600 hover:underline'>firecrawl/firecrawl</a> ⭐ 228532</li>
+<li class='mb-2'><a href='https://github.com/t8y2/motty' class='text-blue-600 hover:underline'>t8y2/motty</a> ⭐ 7041</li>
+<li class='mb-2'><a href='https://github.com/AlexsJones/llmfit' class='text-blue-600 hover:underline'>AlexsJones/llmfit</a> ⭐ 42548</li>
+<li class='mb-2'><a href='https://github.com/OpenBMB/MiniCPM-o' class='text-blue-600 hover:underline'>OpenBMB/MiniCPM-o</a> ⭐ 28425</li>
+<li class='mb-2'><a href='https://github.com/KeygraphHQ/shannon' class='text-blue-600 hover:underline'>KeygraphHQ/shannon</a> ⭐ 56540</li>
+<li class='mb-2'><a href='https://github.com/soxoj/maigret' class='text-blue-600 hover:underline'>soxoj/maigret</a> ⭐ 43898</li>
+<li class='mb-2'><a href='https://github.com/google/osv-scanner' class='text-blue-600 hover:underline'>google/osv-scanner</a> ⭐ 12714</li>
+<li class='mb-2'><a href='https://github.com/LadybirdBrowser/ladybird' class='text-blue-600 hover:underline'>LadybirdBrowser/ladybird</a> ⭐ 73686</li>
+<li class='mb-2'><a href='https://github.com/unslothai/unsloth' class='text-blue-600 hover:underline'>unslothai/unsloth</a> ⭐ 86666</li>
+<li class='mb-2'><a href='https://github.com/huggingface/speech-to-speech' class='text-blue-600 hover:underline'>huggingface/speech-to-speech</a> ⭐ 14843</li>
+<li class='mb-2'><a href='https://github.com/hatchet-dev/hatchet' class='text-blue-600 hover:underline'>hatchet-dev/hatchet</a> ⭐ 9203</li>
+<li class='mb-2'><a href='https://github.com/NVIDIA/SkillEvaluator' class='text-blue-600 hover:underline'>NVIDIA/SkillEvaluator</a> ⭐ 6002</li>
+<li class='mb-2'><a href='https://github.com/DavidHDev/react-bits' class='text-blue-600 hover:underline'>DavidHDev/react-bits</a> ⭐ 56860</li>
+
